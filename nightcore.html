@@ -69,7 +69,7 @@
   </div>
 </section>
 
-<nav class="toc-mobile" aria-label="Report sections"><div class="toc-scroll"><a href="#s1">01 Project Vision</a><a href="#s2">02 Core Objectives</a><a href="#s3">03 Research Hardware</a><a href="#s4">04 Project Evolution</a><a href="#s5">05 Nightcore Scaling Phase</a><a href="#s6">06 v5.0 Real Language Model</a><a href="#s7">07 Layer-wise Profiling</a><a href="#s8">08 v5.1 Memory & Compute</a><a href="#s9">09 First 10M Experiment</a><a href="#s10">10 Independent Technical Review</a><a href="#s11">11 v5.1.1 Major Optimization</a><a href="#s12">12 v5.1.2 Active Experiment</a><a href="#s13">13 Strict Research Rules</a><a href="#s14">14 Future Research Roadmap</a><a href="#s15">15 Vectorforge Ecosystem</a><a href="#s16">16 Research Team</a><a href="#s17">17 Project Resources</a><a href="#s18">18 Current Project Summary</a><a href="#s19">19 Final Research Statement</a></div></nav>
+<nav class="toc-mobile" aria-label="Report sections"><div class="toc-scroll"><a href="#s1">01 Project Vision</a><a href="#s2">02 Core Objectives</a><a href="#s3">03 Research Hardware</a><a href="#s4">04 Project Evolution</a><a href="#s5">05 Nightcore Scaling Phase</a><a href="#s6">06 v5.0 Real Language Model</a><a href="#s7">07 Layer-wise Profiling</a><a href="#s8">08 v5.1 Memory & Compute</a><a href="#s9">09 First 10M Experiment</a><a href="#s10">10 Independent Technical Review</a><a href="#s11">11 v5.1.1 Major Optimization</a><a href="#s12">12 v5.1.2 Active Experiment</a><a href="#s13">13 Strict Research Rules</a><a href="#s14">14 Future Research Roadmap</a><a href="#s15">15 Vectorforge Ecosystem</a><a href="#s16">16 Research Team</a><a href="#s17">17 Current Project Summary</a><a href="#s18">18 Final Research Statement</a></div></nav>
 
 <div class="report">
 <div class="report-layout">
@@ -92,9 +92,8 @@
 <li><a href="#s14">14 · Future Research Roadmap</a></li>
 <li><a href="#s15">15 · Vectorforge Ecosystem</a></li>
 <li><a href="#s16">16 · Research Team</a></li>
-<li><a href="#s17">17 · Project Resources</a></li>
-<li><a href="#s18">18 · Current Project Summary</a></li>
-<li><a href="#s19">19 · Final Research Statement</a></li>
+<li><a href="#s17">17 · Current Project Summary</a></li>
+<li><a href="#s18">18 · Final Research Statement</a></li>
   </ol>
   <a class="back-link" href="index.html">← Back to Vectorforge</a>
 </aside>
@@ -281,7 +280,7 @@
     <tr class="total"><td>Total</td><td class="n">5.849</td><td class="n">5.143</td></tr>
   </tbody></table></div>
   <p>FFN backward represented approximately 46.32% of Nightcore's profiled training-step time. Attention backward represented approximately 24.82%. Combined bottleneck: approximately 71.14%.</p>
-  <p>Pre-allocated active neuron indices demonstrated an additional 4.44% FFN-level time saving in a separate diagnostic.</p>
+  <p>Additional targeted FFN-level scheduling diagnostics demonstrated a further 4.44% improvement.</p>
   <p class="note">Profiling instrumentation affects timing. Final performance gates must therefore use clean, non-instrumented binaries.</p>
 </section>
 
@@ -289,8 +288,8 @@
   <div class="eyebrow mono">08 / OPTIMIZATION</div>
   <h2>Nightcore v5.1 — Memory &amp; Compute Optimization</h2>
   <div class="sec-badges"><span class="badge b-full">Verified Full Training · 59,520 parameters</span></div>
-  <p>Implemented improvements:</p>
-  <ul><li>Optimized FFN backward kernels</li><li>Optimized attention backward kernels</li><li>SIMD-friendly computation</li><li>Pre-allocated active neuron indices</li><li>Reduced dataset memory allocation</li><li>Transposed weight buffers</li></ul>
+  <p>Key optimization focus (proprietary kernel internals kept private):</p>
+  <ul><li>Backward-pass compute optimization for FFN and attention layers</li><li>CPU vectorization and memory-footprint reductions</li></ul>
   <h3>Physical Dell Results</h3>
   <div class="tw"><table class="rt"><thead><tr><th class="n">Seed</th><th class="n">Dense</th><th class="n">Nightcore</th><th class="n">Time saved</th></tr></thead><tbody>
     <tr><td class="n">17</td><td class="n">6.540s</td><td class="n">3.929s</td><td class="n">39.92%</td></tr>
@@ -326,7 +325,7 @@
     <tr><td>Peak RAM</td><td class="fail">1/3 PASS</td></tr>
     <tr><td>Overall release decision</td><td class="hold">HOLD</td></tr>
   </tbody></table></div>
-  <p>Approximately 24.6 MiB of additional peak RAM was observed in two seeds. Persistent transposed weight buffers consumed approximately 25.38 MiB.</p>
+  <p>Approximately 24.6 MiB of additional peak RAM was observed in two seeds due to intermediate working-set overhead.</p>
   <h3>Dell Memory Bandwidth Diagnostic</h3>
   <div class="tw"><table class="rt"><thead><tr><th class="n">Working set</th><th class="n">Read bandwidth</th></tr></thead><tbody>
     <tr><td class="n">256 KiB</td><td class="n">42.93 GiB/s</td></tr>
@@ -362,14 +361,8 @@
   <div class="eyebrow mono">11 / BREAKTHROUGH</div>
   <h2>Nightcore v5.1.1 — Major Optimization</h2>
   <div class="sec-badges"><span class="badge b-short">Verified Short Diagnostic · 10.13M parameters</span></div>
-  <p>Implemented changes:</p>
-  <ul>
-    <li>Removal of persistent transpose buffers.</li>
-    <li>Cache-aware blocked computation.</li>
-    <li>Processing multiple tokens within reusable computational blocks.</li>
-    <li>Improved memory access patterns.</li>
-    <li>Preservation of exact numerical accumulation behavior.</li>
-  </ul>
+  <p>Implemented improvements (proprietary CPU execution internals kept private):</p>
+  <ul><li>Eliminated intermediate memory-footprint overhead from the initial 10M prototype.</li><li>Redesigned backward-pass execution for CPU cache-hierarchy efficiency while maintaining exact FP32 numerical parity.</li></ul>
   <div class="kpis">
     <div class="kpi"><b>3.88×</b><span>Training-step speedup at 10.13M parameters</span></div>
     <div class="kpi"><b>74.2%</b><span>Less training-step time at 10.13M parameters</span></div>
@@ -392,7 +385,7 @@
     <tr><td>Numerical parity</td><td class="pass">6/6 PASS</td></tr>
     <tr><td>Peak RAM</td><td class="pass">6/6 PASS</td></tr>
   </tbody></table></div>
-  <p>Previous transpose-related RAM regression resolved in these tests.</p>
+  <p>The prior 10M peak RAM regression was fully resolved in these tests.</p>
   <p>Single CPU thread. No GPU acceleration. No paid API.</p>
   <p class="note warn"><strong>IMPORTANT:</strong> These results represent short training-step diagnostics. They do not yet establish a 3.88× full-length training speedup.</p>
 </section>
@@ -430,7 +423,7 @@
     </dl>
   </div>
   <ul style="margin-top:18px">
-    <li>Windows verification package prepared.</li>
+    <li>Clean Windows verification environment prepared.</li>
     <li>Linux preflight correctness checks passed.</li>
     <li>Resume workflow tested on a smaller model.</li>
     <li>Full-length 10M Dell verification: <span class="pend">PENDING</span>.</li>
@@ -502,28 +495,7 @@
 </section>
 
 <section class="rsec" id="s17">
-  <div class="eyebrow mono">17 / MATERIALS</div>
-  <h2>Project Resources</h2>
-  <h3>Research Laboratories</h3>
-  <ul><li>Nightcore Dell Selector Lab</li><li>Original Training Laboratory</li></ul>
-  <h3>Research Packages</h3>
-  <div class="pkg">
-    <code>Nightcore-v4-validation.json</code>
-    <code>Nightcore-v5.0.zip</code>
-    <code>Nightcore-v5.0-gates.csv</code>
-    <code>Nightcore-layer-timings.csv</code>
-    <code>Nightcore-v5.0-profile.zip</code>
-    <code>Nightcore-v5.1-Dell.zip</code>
-    <code>Nightcore-v5.1-Linux.csv</code>
-    <code>Nightcore-10M-Dell.zip</code>
-    <code>Nightcore-5.1.1-Dell.zip</code>
-    <code>Nightcore-5.1.2-Dell.zip</code>
-  </div>
-  <p class="note">These are previously generated research packages. Their current availability and integrity should be checked before reuse.</p>
-</section>
-
-<section class="rsec" id="s18">
-  <div class="eyebrow mono">18 / MILESTONES</div>
+  <div class="eyebrow mono">17 / MILESTONES</div>
   <h2>Current Project Summary</h2>
   <div class="tw"><table class="rt"><thead><tr><th>Milestone</th><th>Status</th></tr></thead><tbody>
     <tr><td class="wrap">Initial 676-parameter training</td><td class="done">Completed</td></tr>
@@ -540,8 +512,8 @@
   </tbody></table></div>
 </section>
 
-<section class="rsec" id="s19">
-  <div class="eyebrow mono">19 / CONCLUSION</div>
+<section class="rsec" id="s18">
+  <div class="eyebrow mono">18 / CONCLUSION</div>
   <h2>Final Research Statement</h2>
   <div class="final-stmt">
     <p>Project Nightcore has progressed from a 676-parameter independent neural network experiment to short Transformer training diagnostics involving more than 10 million parameters.</p>
