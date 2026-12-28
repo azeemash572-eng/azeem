@@ -32,7 +32,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="lab.css"></head>
+<link rel="stylesheet" href="lab.css">
+<link rel="stylesheet" href="nightcore.css"></head>
 <body>
 <canvas id="net" aria-hidden="true"></canvas>
 <div class="grid-overlay" aria-hidden="true"></div>
@@ -43,7 +44,7 @@
   </a>
   <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   <nav class="links">
-    <a href="#nightcore">Research</a><a href="#about">About</a>
+    <a href="#nightcore">Research</a><a href="nightcore.html">Nightcore Report</a><a href="#about">About</a>
     <a href="#astra">Astra AI</a>
     <a href="#skills">Skills</a>
     <a href="#experience">Experience</a>
@@ -84,7 +85,21 @@
 <h3 class="h3-gap">Research log</h3>
 <div class="projects"><article class="card"><div class="mono">V0.5 – V0.6</div><h3>Compute engine</h3><p>Tested integer matrix operations and switched between algorithms as inputs changed. A sustained test measured 1.27× the throughput of fixed SIMD.</p></article>
 <article class="card"><div class="mono">V0.7 – V0.8</div><h3>Local training</h3><p>Started with 676 parameters, then scaled to 8,836 and 100,228. The classifier learns from randomly initialized weights without a paid API.</p></article>
-<article class="card"><div class="mono">PLANNED</div><h3>Next experiments</h3><p>Calibrate method selection on each device, investigate slow first runs and test larger models. Then evaluate on real data before exploring a small language model.</p></article></div>
+<article class="card"><div class="mono">V5.1 · DELL</div><h3>Real language-model training</h3><p>On a 59,520-parameter character-level Transformer trained on TinyShakespeare, Nightcore cut full training time by approximately 40.23% on the Dell Latitude 5410, with final-weight, validation-loss and peak RAM parity.</p></article></div>
+<div class="report-panel" id="nightcore-report">
+<div class="rp-top"><span class="mono">MASTER RESEARCH REPORT &nbsp; / &nbsp; V5.1.2</span><span class="badge b-short">Verified Short Diagnostic</span></div>
+<h3>Nightcore v5.1.2 — Master Research &amp; Technical Handover</h3>
+<p>In the v5.1.1 short training-step diagnostic on a 10.13M-parameter Transformer, Nightcore reached a <strong>3.88× speedup</strong> and a <strong>74.2% step-time reduction</strong> on the Dell Latitude 5410 (Intel i5-10310U), with <strong>6/6 exact numerical parity</strong> and <strong>6/6 peak RAM</strong> checks passed. Single CPU thread, no GPU.</p>
+<div class="kpis">
+<div class="kpi"><b>3.88×</b><span>Training-step speedup · 10.13M parameters</span></div>
+<div class="kpi"><b>74.2%</b><span>Less training-step time · 10.13M parameters</span></div>
+<div class="kpi"><b>6/6</b><span>Exact numerical parity PASS</span></div>
+<div class="kpi"><b>6/6</b><span>Peak RAM PASS</span></div>
+</div>
+<p>These are short diagnostics. They do not yet establish a 3.88× full-length training speedup.</p>
+<div class="rp-active"><span class="badge b-active">Active / Pending Verification</span><span>v5.1.2 full-length 10M verification (600 steps, 3 seeds, CPU 0) is running. Full-length 10M Dell verification: pending.</span></div>
+<div class="cta"><a class="btn btn-gold" href="nightcore.html">Read Full Nightcore v5.1.2 Master Report →</a></div>
+</div>
 </div></section>
 <section id="about" class="section"><div class="container narrow"><div class="eyebrow mono">02 / PROFILE</div><h2>About</h2>
 <p>Muhammad Azeem Ashfaq is an independent AI researcher and developer based in Muscat, Oman. He founded Vectorforge Research Center and leads Project Nightcore, where he investigates how to reduce training time while preserving model accuracy.</p>
