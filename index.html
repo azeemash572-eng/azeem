@@ -126,13 +126,14 @@
 
       <div class="terminal reveal" aria-label="Astra AI architecture">
         <div class="term-bar"><i></i><i></i><i></i><span>astra.config</span></div>
-<pre class="mono"><code><span class="c">// how Astra thinks</span>
+<pre class="mono"><code><span class="c">// local-only Android architecture (in verification)</span>
 <span class="k">const</span> astra = {
   input:   <span class="s">"voice (STT)"</span>,
   output:  <span class="s">"voice (TTS)"</span>,
-  llm:     [<span class="s">"Gemini"</span>, <span class="s">"Groq"</span>],
-  fallback:<span class="s">"local Ollama"</span>,
-  offline: <span class="s">"Qwen2.5-0.5B · LiteRT"</span>,
+  llm:     <span class="s">"Local GGUF model"</span>,
+  cloud:   <span class="s">"Disabled"</span>,
+  fallback:<span class="s">"No cloud fallback"</span>,
+  engine:  <span class="s">"Nightcore · On/Off testing"</span>,
   web:     <span class="s">"PWA · GitHub Pages"</span>,
   android: <span class="s">"Java · Gradle"</span>,
 };</code></pre>
@@ -140,6 +141,7 @@
     </div>
 
     <h3 class="h3-gap reveal">Features built across versions</h3>
+    <p>Earlier web and Android builds may differ from the local-only Android development target. Network-dependent features require internet access; local model verification and Nightcore comparison tests are in progress.</p>
     <div class="features">
       <div class="feat reveal"><b>◉</b><h4>Voice in &amp; out</h4><p>Speech-to-text input and text-to-speech replies for hands-free conversation.</p></div>
       <div class="feat reveal"><b>☏</b><h4>Phone actions</h4><p>Calls, SMS, WhatsApp messages and alarms — always with user confirmation first.</p></div>
@@ -148,7 +150,7 @@
       <div class="feat reveal"><b>◐</b><h4>Photo editing</h4><p>Image editing, including object removal.</p></div>
       <div class="feat reveal"><b>✚</b><h4>AI Doctor mode</h4><p>A dedicated mode for general health advice.</p></div>
       <div class="feat reveal"><b>◈</b><h4>Owner voice ID</h4><p>Recognises its owner's voice.</p></div>
-      <div class="feat reveal"><b>✦</b><h4>On-device AI</h4><p>Optional offline model (Qwen2.5-0.5B via LiteRT) running on the phone.</p></div>
+      <div class="feat reveal"><b>✦</b><h4>On-device AI</h4><p>Local GGUF model import and on-device inference, with Nightcore comparison testing in progress. No cloud language-model fallback.</p></div>
     </div>
 
     <div class="next card reveal">
@@ -169,7 +171,7 @@
     <div class="skill-groups">
       <div class="card reveal"><h3>Web</h3><ul class="chips"><li>JavaScript</li><li>HTML / CSS</li><li>PWA</li><li>GitHub Pages</li></ul></div>
       <div class="card reveal"><h3>Mobile</h3><ul class="chips"><li>Android</li><li>Java</li><li>Gradle</li></ul></div>
-      <div class="card reveal"><h3>AI</h3><ul class="chips"><li>LLM APIs — Gemini, Groq</li><li>Prompt engineering</li><li>Speech (STT / TTS)</li><li>On-device AI</li><li>Neural network training</li><li>CPU benchmarking</li></ul></div>
+      <div class="card reveal"><h3>AI</h3><ul class="chips"><li>Local language-model inference</li><li>Prompt engineering</li><li>Speech (STT / TTS)</li><li>On-device AI</li><li>Neural network training</li><li>CPU benchmarking</li></ul></div>
       <div class="card reveal"><h3>Research methods</h3><ul class="chips"><li>Sparse computation</li><li>Gradient checks</li><li>Held-out testing</li></ul></div>
     </div>
   </div>
