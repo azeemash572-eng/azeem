@@ -51,12 +51,12 @@
     <p class="kicker mono">VECTORFORGE RESEARCH CENTER</p>
     <h1>Project Nightcore</h1>
     <p class="title">Master Research &amp; Technical Handover</p>
-    <p class="lead">The complete written record of Project Nightcore, from the early CHANDA computational experiments to the current v5.1.2 full-length verification of a 10.13M-parameter Transformer on an ordinary laptop CPU.</p>
+    <p class="lead">The complete written record of Project Nightcore, from the early CHANDA computational experiments to the completed v5.1.2 full-length verification of a 10.13M-parameter Transformer on an ordinary laptop CPU.</p>
     <div class="nc-meta">
-      <div><span>Date</span><b>28 December 2026</b></div>
+      <div><span>Last updated</span><b>29 December 2026</b></div>
       <div><span>Founder &amp; Project Lead</span><b>Muhammad Azeem Ashfaq</b></div>
       <div><span>Current Version</span><b>Nightcore v5.1.2</b></div>
-      <div><span>Research Status</span><b>Active</b></div>
+      <div><span>Research Status</span><b>Completed / Validated checkpoint</b></div>
       <div><span>Hardware</span><b>Dell Latitude 5410 · Intel i5-10310U</b></div>
       <div><span>Configuration</span><b>Single CPU thread · No GPU</b></div>
     </div>
@@ -64,12 +64,12 @@
       <span class="badge b-hist">Historical</span>
       <span class="badge b-full">Verified Full Training</span>
       <span class="badge b-short">Verified Short Diagnostic</span>
-      <span class="badge b-active">Active / Pending Verification</span>
+      <span class="badge b-future">Planned Research</span>
     </div>
   </div>
 </section>
 
-<nav class="toc-mobile" aria-label="Report sections"><div class="toc-scroll"><a href="#s1">01 Project Vision</a><a href="#s2">02 Core Objectives</a><a href="#s3">03 Research Hardware</a><a href="#s4">04 Project Evolution</a><a href="#s5">05 Nightcore Scaling Phase</a><a href="#s6">06 v5.0 Real Language Model</a><a href="#s7">07 Layer-wise Profiling</a><a href="#s8">08 v5.1 Memory & Compute</a><a href="#s9">09 First 10M Experiment</a><a href="#s10">10 Independent Technical Review</a><a href="#s11">11 v5.1.1 Major Optimization</a><a href="#s12">12 v5.1.2 Active Experiment</a><a href="#s13">13 Strict Research Rules</a><a href="#s14">14 Future Research Roadmap</a><a href="#s15">15 Vectorforge Ecosystem</a><a href="#s16">16 Research Team</a><a href="#s17">17 Current Project Summary</a><a href="#s18">18 Final Research Statement</a></div></nav>
+<nav class="toc-mobile" aria-label="Report sections"><div class="toc-scroll"><a href="#s1">01 Project Vision</a><a href="#s2">02 Core Objectives</a><a href="#s3">03 Research Hardware</a><a href="#s4">04 Project Evolution</a><a href="#s5">05 Nightcore Scaling Phase</a><a href="#s6">06 v5.0 Real Language Model</a><a href="#s7">07 Layer-wise Profiling</a><a href="#s8">08 v5.1 Memory & Compute</a><a href="#s9">09 First 10M Experiment</a><a href="#s10">10 Independent Technical Review</a><a href="#s11">11 v5.1.1 Major Optimization</a><a href="#s12">12 v5.1.2 Final Results</a><a href="#s13">13 Strict Research Rules</a><a href="#s14">14 Future Research Roadmap</a><a href="#s15">15 Vectorforge Ecosystem</a><a href="#s16">16 Research Team</a><a href="#s17">17 Current Project Summary</a><a href="#s18">18 Final Research Statement</a></div></nav>
 
 <div class="report">
 <div class="report-layout">
@@ -87,7 +87,7 @@
 <li><a href="#s9">09 · First 10M Experiment</a></li>
 <li><a href="#s10">10 · Independent Technical Review</a></li>
 <li><a href="#s11">11 · v5.1.1 Major Optimization</a></li>
-<li><a href="#s12">12 · v5.1.2 Active Experiment</a></li>
+<li><a href="#s12">12 · v5.1.2 Final Results</a></li>
 <li><a href="#s13">13 · Strict Research Rules</a></li>
 <li><a href="#s14">14 · Future Research Roadmap</a></li>
 <li><a href="#s15">15 · Vectorforge Ecosystem</a></li>
@@ -287,7 +287,7 @@
 <section class="rsec" id="s8">
   <div class="eyebrow mono">08 / OPTIMIZATION</div>
   <h2>Nightcore v5.1 — Memory &amp; Compute Optimization</h2>
-  <div class="sec-badges"><span class="badge b-full">Verified Full Training · 59,520 parameters</span></div>
+  <div class="sec-badges"><span class="badge b-hist">Earlier version · Historical</span><span class="badge b-full">Verified Full Training · 59,520 parameters</span></div>
   <p>Key optimization focus (proprietary kernel internals kept private):</p>
   <ul><li>Backward-pass compute optimization for FFN and attention layers</li><li>CPU vectorization and memory-footprint reductions</li></ul>
   <h3>Physical Dell Results</h3>
@@ -296,7 +296,7 @@
     <tr><td class="n">43</td><td class="n">6.560s</td><td class="n">3.890s</td><td class="n">40.70%</td></tr>
     <tr><td class="n">89</td><td class="n">6.569s</td><td class="n">3.936s</td><td class="n">40.08%</td></tr>
   </tbody></table></div>
-  <p>Combined time saving: approximately 40.23%.</p>
+  <p>Earlier v5.1 combined full training-time reduction: approximately 40.23%. This is a separate result from the v5.1.2 full-length verification in <a class="gold" href="#s12">Section 12</a>.</p>
   <p>Peak RAM reduction: approximately 14.2%.</p>
   <h4>Verification</h4>
   <div class="tw"><table class="rt"><tbody>
@@ -360,7 +360,7 @@
 <section class="rsec" id="s11">
   <div class="eyebrow mono">11 / BREAKTHROUGH</div>
   <h2>Nightcore v5.1.1 — Major Optimization</h2>
-  <div class="sec-badges"><span class="badge b-short">Verified Short Diagnostic · 10.13M parameters</span></div>
+  <div class="sec-badges"><span class="badge b-hist">Earlier version · Historical</span><span class="badge b-short">Verified Short Diagnostic · 10.13M parameters</span></div>
   <p>Implemented improvements (proprietary CPU execution internals kept private):</p>
   <ul><li>Eliminated intermediate memory-footprint overhead from the initial 10M prototype.</li><li>Redesigned backward-pass execution for CPU cache-hierarchy efficiency while maintaining exact FP32 numerical parity.</li></ul>
   <div class="kpis">
@@ -387,51 +387,57 @@
   </tbody></table></div>
   <p>The prior 10M peak RAM regression was fully resolved in these tests.</p>
   <p>Single CPU thread. No GPU acceleration. No paid API.</p>
-  <p class="note warn"><strong>IMPORTANT:</strong> These results represent short training-step diagnostics. They do not yet establish a 3.88× full-length training speedup.</p>
+  <p class="note warn"><strong>IMPORTANT:</strong> These earlier v5.1.1 results represent short training-step diagnostics. They are distinct from the later v5.1.2 full-length verification and do not represent a 3.88× full-length training speedup. The v5.1.2 full-length result is reported in <a class="gold" href="#s12">Section 12</a>.</p>
 </section>
 
 <section class="rsec" id="s12">
-  <div class="eyebrow mono">12 / CURRENT WORK</div>
-  <h2>Nightcore v5.1.2 — Current Active Experiment</h2>
-  <div class="sec-badges"><span class="badge b-active">Active / Pending Verification</span></div>
-  <p>Current objective: Verify whether the 10.13M-parameter short-benchmark acceleration remains stable throughout full-length language-model training.</p>
-  <h3>Verification Configuration</h3>
+  <div class="eyebrow mono">12 / FINAL VERIFIED RESULTS</div>
+  <h2>Nightcore v5.1.2 — Completed Full-Length Verification</h2>
+  <div class="sec-badges"><span class="badge b-full">Completed / Validated checkpoint</span></div>
+  <p>Nightcore v5.1.2 has completed its full-length training and diagnostic verification on the physical Dell Latitude 5410. v5.1.2 is preserved as a validated research checkpoint for this specific workload.</p>
+  <div class="kpis">
+    <div class="kpi"><b>47.6%</b><span>Approximate average time-to-target reduction</span></div>
+    <div class="kpi"><b>12/12</b><span>Final weight hash parity · clean pairs</span></div>
+    <div class="kpi"><b>PASS</b><span>All official clean benchmark gates</span></div>
+    <div class="kpi"><b>24 + 6</b><span>Clean runs + monitoring runs</span></div>
+  </div>
+  <h3>Final Results</h3>
+  <div class="tw"><table class="rt"><thead><tr><th>Item</th><th>Configuration / Result</th></tr></thead><tbody>
+    <tr><td class="wrap">Platform</td><td class="wrap">Physical Dell Latitude 5410 · Intel Core i5-10310U · single CPU thread</td></tr>
+    <tr><td class="wrap">Model and training</td><td class="wrap">10,128,672 parameters · 600 training steps · three independent seeds</td></tr>
+    <tr><td class="wrap">Benchmark runs</td><td class="wrap">24 clean runs and six monitoring runs</td></tr>
+    <tr><td class="wrap">Average time-to-target reduction</td><td class="wrap">Approximately 47.6%</td></tr>
+    <tr><td class="wrap">Official clean benchmark gates</td><td class="wrap">All PASS</td></tr>
+    <tr><td class="wrap">Final weight hash parity</td><td class="wrap">12/12 clean pairs</td></tr>
+    <tr><td class="wrap">Gradient norms and training loss traces</td><td class="wrap">Exact agreement across 1,800 paired training steps</td></tr>
+    <tr><td class="wrap">Clean and monitoring final weight hashes</td><td class="wrap">Identical</td></tr>
+    <tr><td class="wrap">Checkpoint status</td><td class="wrap">Preserved as a validated research checkpoint for this specific workload</td></tr>
+  </tbody></table></div>
+  <h3>Additional Findings</h3>
+  <div class="tw"><table class="rt"><thead><tr><th>Measurement</th><th>Finding</th></tr></thead><tbody>
+    <tr><td class="wrap">RAM</td><td class="wrap">Individual RAM comparisons: 11/12 PASS. The aggregate RAM gate passed.</td></tr>
+    <tr><td class="wrap">CPU frequency</td><td class="wrap">Reported CPU frequencies varied between 1,505 and 1,706 MHz.</td></tr>
+    <tr><td class="wrap">Monitoring timings</td><td class="wrap">Monitoring timings showed substantial variability.</td></tr>
+    <tr><td class="wrap">Thermal and power</td><td class="wrap">Direct thermal and power measurements were unavailable.</td></tr>
+  </tbody></table></div>
+  <p class="note warn"><strong>Scope:</strong> These results apply to one specific workload, on one machine (Dell Latitude 5410), using a single CPU thread. They do not establish performance for other workloads or hardware. The project does not claim to replace GPUs or achieve artificial general intelligence.</p>
+  <h3>Verification Configuration and Criteria</h3>
   <div class="tw"><table class="rt"><tbody>
     <tr><td>Model parameters</td><td>10,128,672</td></tr>
     <tr><td>Training steps</td><td>600</td></tr>
     <tr><td>Independent seeds</td><td>3</td></tr>
     <tr><td>Clean benchmark runs</td><td>24</td></tr>
+    <tr><td>Monitoring runs</td><td>6</td></tr>
     <tr><td>CPU threads</td><td>1</td></tr>
     <tr><td>Minimum time-to-target saving</td><td>20% per seed</td></tr>
     <tr><td>Exact final weights</td><td>Required</td></tr>
     <tr><td>Exact validation loss parity</td><td>Required</td></tr>
     <tr><td>Peak RAM</td><td>No greater than baseline</td></tr>
   </tbody></table></div>
-  <h3>Additional Monitoring</h3>
-  <p>Recommended by the independent technical review:</p>
-  <ul><li>CPU frequency throughout training.</li><li>Sustained wall-clock step timing.</li><li>Thermal stability.</li><li>Gradient norms.</li><li>Validation loss progression.</li></ul>
-  <p style="margin-top:12px">Monitoring is performed separately from clean performance benchmarks to avoid instrumentation overhead.</p>
-  <h3>Current Status</h3>
-  <div class="status-card" role="group" aria-label="Nightcore v5.1.2 running status">
-    <div class="sc-head"><span class="sc-check" aria-hidden="true">✓</span><h3>Nightcore v5.1.2 — Running</h3></div>
-    <dl>
-      <div class="sc-row"><dt>Model size</dt><dd>10.13M parameters</dd></div>
-      <div class="sc-row"><dt>Mode</dt><dd>Clean benchmark</dd></div>
-      <div class="sc-row"><dt>CPU</dt><dd>CPU 0</dd></div>
-      <div class="sc-row"><dt>Gradient verification</dt><dd><span class="pill">In progress</span></dd></div>
-      <div class="sc-row"><dt>Estimated duration</dt><dd>9–11+ hours</dd></div>
-    </dl>
-  </div>
-  <ul style="margin-top:18px">
-    <li>Clean Windows verification environment prepared.</li>
-    <li>Linux preflight correctness checks passed.</li>
-    <li>Resume workflow tested on a smaller model.</li>
-    <li>Full-length 10M Dell verification: <span class="pend">PENDING</span>.</li>
-    <li>Direct temperature monitoring: Not available.</li>
-    <li>Estimated clean benchmark duration: 9–11+ hours.</li>
-    <li>Estimated monitoring duration: 2–3+ hours.</li>
-  </ul>
-  <p class="note warn">A smaller-model workflow test did not pass its speed gate. Therefore, full-length 10M performance must be measured rather than assumed.</p>
+  <p class="note">Monitoring was performed separately from clean performance benchmarks to avoid instrumentation overhead.</p>
+  <h3>Earlier Results — Separate Experiments</h3>
+  <p>Earlier v5.1: approximately 40.23% full training-time reduction on a 59,520-parameter Transformer (<a class="gold" href="#s8">Section 8</a>). Earlier v5.1.1: 3.88× training-step speedup and 74.2% step-time reduction in short diagnostics (<a class="gold" href="#s11">Section 11</a>). These historical results used different experiments and metrics and are distinct from the v5.1.2 full-length time-to-target result of approximately 47.6%.</p>
+  <p><strong>Next: v5.2 Learning &amp; Accuracy Optimization</strong> — planned; see the <a class="gold" href="#s14">Future Research Roadmap</a>.</p>
 </section>
 
 <section class="rsec" id="s13">
@@ -459,14 +465,19 @@
 <section class="rsec" id="s14">
   <div class="eyebrow mono">14 / ROADMAP</div>
   <h2>Future Research Roadmap</h2>
-  <div class="sec-badges"><span class="badge b-active">v5.1.2 Pending</span><span class="badge b-future">v5.2 – v5.4 Planned</span></div>
+  <div class="sec-badges"><span class="badge b-full">v5.1.2 Completed</span><span class="badge b-future">v5.2 – v5.4 Planned</span></div>
+  <div class="mini" id="v52-roadmap">
+    <span class="mono">NEXT PHASE · PLANNED</span>
+    <h4>Nightcore v5.2 — Learning and Accuracy Optimization</h4>
+    <p>Building on the preserved v5.1.2 checkpoint, the planned next phase will investigate:</p>
+    <ul><li>Learning-rate warmup.</li><li>Progressive sparsity.</li><li>Gradient stability.</li><li>Validation-loss improvement.</li></ul>
+    <p style="margin-top:12px">The goal is to pursue these improvements without sacrificing existing computational efficiency. These are planned research objectives, not completed results.</p>
+  </div>
   <div class="cols2">
-    <div class="mini"><span class="mono">V5.1.2</span><h4>Full-length verification</h4><p>Full-length 10M training verification.</p></div>
-    <div class="mini"><span class="mono">V5.2</span><h4>Accuracy and training-quality optimization</h4><ul><li>Learning-rate warmup.</li><li>Progressive sparsity.</li><li>Independent ablation experiments.</li><li>Gradient stability.</li><li>Improved validation loss.</li><li>Loss-per-second measurement.</li></ul></div>
     <div class="mini"><span class="mono">V5.3</span><h4>Layer-wise adaptive computation</h4><ul><li>Automatic dense/sparse selection.</li><li>Hardware-aware kernel selection.</li><li>Cache-aware execution.</li><li>Runtime workload profiling.</li><li>Intelligent fallback mechanisms.</li></ul></div>
     <div class="mini"><span class="mono">V5.4</span><h4>Scaling and bandwidth research</h4><p>Further model scaling and memory-bandwidth research.</p><p>Potential future targets:</p><ul><li>20M parameters</li><li>50M parameters</li><li>100M parameters</li></ul></div>
   </div>
-  <p class="note">These are research ambitions, not completed milestones.</p>
+  <p class="note">v5.1.2 is completed. The v5.2 – v5.4 items are planned research ambitions, not completed milestones.</p>
   <h3>Long-Term Development</h3>
   <ul><li>Multi-threaded CPU acceleration.</li><li>Mobile CPU optimization.</li><li>Android native runtime.</li><li>ARM NEON optimization.</li><li>Hardware-aware memory scheduling.</li><li>Optional GPU/NPU support.</li><li>Distributed computation.</li><li>Independent language-model development.</li></ul>
 </section>
@@ -507,7 +518,8 @@
     <tr><td class="wrap">10M short-training speed gate</td><td class="done">Passed</td></tr>
     <tr><td class="wrap">10M short-training RAM gate</td><td class="done">Passed</td></tr>
     <tr><td class="wrap">10M short-training numerical parity</td><td class="done">Passed</td></tr>
-    <tr><td class="wrap">10M full-length verification</td><td class="pend">Pending</td></tr>
+    <tr><td class="wrap">v5.1.2 10M full-length verification</td><td class="done">Completed</td></tr>
+    <tr><td class="wrap">v5.2 Learning and Accuracy Optimization</td><td class="fut">Planned</td></tr>
     <tr><td class="wrap">Independent general-purpose AI</td><td class="fut">Future objective</td></tr>
   </tbody></table></div>
 </section>
@@ -516,10 +528,11 @@
   <div class="eyebrow mono">18 / CONCLUSION</div>
   <h2>Final Research Statement</h2>
   <div class="final-stmt">
-    <p>Project Nightcore has progressed from a 676-parameter independent neural network experiment to short Transformer training diagnostics involving more than 10 million parameters.</p>
-    <p>The strongest reported physical-device result is a 3.88× training-step acceleration with exact numerical parity and no peak RAM regression in the tested 10M workload.</p>
-    <p>A separate full-length 59,520-parameter language-model experiment demonstrated approximately 40.23% training-time reduction on the Dell Latitude 5410.</p>
-    <p>The next critical milestone is full-length verification of the 10M model.</p>
+    <p>Project Nightcore has progressed from a 676-parameter independent neural network experiment to completed full-length Transformer training verification involving more than 10 million parameters.</p>
+    <p>The completed Nightcore v5.1.2 full-length verification achieved approximately 47.6% average time-to-target reduction, with 12/12 clean final weight hash parity and all official clean benchmark gates passed across 24 clean runs and six monitoring runs. It is preserved as a validated research checkpoint for this specific workload: one workload, one machine, single CPU thread.</p>
+    <p>Earlier v5.1.1 short diagnostics reported a 3.88× training-step acceleration with exact numerical parity and no peak RAM regression in those separate short tests.</p>
+    <p>An earlier, separate v5.1 full-length 59,520-parameter language-model experiment demonstrated approximately 40.23% training-time reduction on the Dell Latitude 5410.</p>
+    <p>The next planned phase is Nightcore v5.2 — Learning and Accuracy Optimization.</p>
     <p>The project does not claim to have replaced GPUs or achieved artificial general intelligence.</p>
     <p>Its purpose is to demonstrate measurable improvements in computational efficiency through disciplined software engineering, independent testing and hardware-aware optimization.</p>
   </div>
@@ -528,6 +541,7 @@
     <h3>PROJECT NIGHTCORE</h3>
     <p><em>Intelligence Through Computational Efficiency.</em></p>
     <p>Founded by Muhammad Azeem Ashfaq.</p>
+    <p class="mono" style="margin-top:12px;font-size:.8rem">Last updated: 29 December 2026</p>
     <div class="cta"><a class="btn btn-ghost" href="index.html">← Back to Vectorforge</a></div>
   </div>
 </section>
